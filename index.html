@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="assets/styles.css">
+        <title>QuickParse</title>
+    </head>
+    <body>
+        <button id="openPip">Open Always-on-Top Popup</button>
+
+        <div id="popup-content" style="display: block;">
+        <div id="widget" style="font-family: sans-serif; padding: 16px;">
+            <h3 class="violettxt">Always on Top</h3>
+            <p>This stays above all tabs and apps.</p>
+            <button id="ping">Click me</button>
+        </div>
+        </div>
+
+        <script>
+        const container = document.getElementById("popup-content");
+        const widget = document.getElementById("widget");
+
+        // Attach inner button listeners ONCE
+        widget.querySelector("#ping").addEventListener("click", () => {
+            alert("Clicked from the floating window!");
+        });
+
+
+        async function loadPopup() {
+            if (!("documentPictureInPicture" in window)) {
+            alert("Document Picture-in-Picture is not supported in this browser.");
+            return;
+            }
+            
+            const pipWindow = await documentPictureInPicture.requestWindow({
+            width: 320,
+            height: 200,
+            });
+            const link = document.querySelector('link[rel="stylesheet"]').cloneNode();
+            pipWindow.document.head.append(link);
+
+            // Move the widget into the popup
+            pipWindow.document.body.append(widget);
+
+            // Move the widget back to the main page when the popup closes
+            pipWindow.addEventListener("pagehide", () => {
+            container.append(widget);
+            });
+        };
+        document.getElementById("openPip").addEventListener("click", async () => {
+            loadPopup();
+        });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,8 @@
+word frequency list + ing forms:
+https://github.com/bnpd/freqListsLemmatized/blob/main/en.txt
+
+irregular verbs:
+https://github.com/WithEnglishWeCan/generated-english-irregular-verbs/blob/master/irregular.verbs.build.json
+
+
+irregular nouns: 

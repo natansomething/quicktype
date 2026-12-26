@@ -1,0 +1,30 @@
+{
+    "words": [
+        {
+            "full": "be",
+            "cat": "aux",
+            "forms": {
+                "past": "was",
+                "past3": ""
+            }
+        },
+        {
+            "full": "I",
+            "cat": "perpro",
+            "forms": "none"
+        },
+        {
+            "full": "do",
+            "cat": "did",
+            "past": "done",
+            "perf": "gotten"
+        },
+        {
+            "full": "get",
+            "cat": "verb",
+            "past": "got",
+            "perf": "gotten"
+        }
+
+    ]
+}

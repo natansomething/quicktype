@@ -1,0 +1,10 @@
+Numbers are treated as function keys, they play different roles based on whether they're placed at the beginning or the end of a wordcode.
+
+1 - ing form
+	eg. take -> taking
+2 - past simple
+	eg. h2 (have2) -> had
+3 & 4 - verb conjugation
+	this is by far the most complex feature
+	3 - 3rd person /-s
+	

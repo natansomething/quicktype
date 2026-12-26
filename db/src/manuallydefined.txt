@@ -1,0 +1,35 @@
+//pronouns
+I|i
+you|y
+it|x
+we|w
+me|m
+he|h
+she|sh
+
+
+
+you it we me he my your they she him her his us them our their yourself myself its em himself themselves herself ourselves itself id im theirs 'em wed youre hes ive
+
+that|t
+y|yes
+n|no
+
+//conjugations
+im|I'm
+m|am
+
+sd | should
+wd | would
+cd | could
+
+
+
+r|your
+ur|you're
+idk|I don't know
+idc|I don't care
+idr|I don't remember
+tbh|to be honest
+
+
