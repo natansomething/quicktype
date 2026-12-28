@@ -2,6 +2,7 @@
     "words": [
         {
             "full": "be",
+            "code": "b",
             "cat": "aux",
             "forms": {
                 "past": "was",
@@ -10,17 +11,20 @@
         },
         {
             "full": "I",
+            "code": "i",
             "cat": "perpro",
             "forms": "none"
         },
         {
             "full": "do",
+            "code": "d",
             "cat": "did",
             "past": "done",
             "perf": "gotten"
         },
         {
             "full": "get",
+            "code": "gt",
             "cat": "verb",
             "past": "got",
             "perf": "gotten"

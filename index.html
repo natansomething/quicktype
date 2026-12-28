@@ -1,21 +1,54 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <link rel="stylesheet" href="assets/styles.css">
-        <title>QuickParse</title>
-    </head>
-    <body>
-        <button id="openPip">Open Always-on-Top Popup</button>
 
-        <div id="popup-content" style="display: block;">
-        <div id="widget" style="font-family: sans-serif; padding: 16px;">
+<head>
+    <link rel="stylesheet" href="assets/styles.css">
+    <title>QuickType</title>
+</head>
+
+<body>
+    <button id="openPip">Open popup</button>
+
+    <div id="popup-content" style="display: block;">
+        <div id="widget" style="font-family: sans-serif; padding: 16px; ">
             <h3 class="violettxt">Always on Top</h3>
-            <p>This stays above all tabs and apps.</p>
+            <div style="display: inline-flex; width: 100%" ; justify-content:stretch>
+                <div style="background-color:#c5d4db; display: flex; flex-direction: column; width: 60%">
+                    <textarea id="input">eng</textarea>
+                    <textarea id="output">English</textarea>
+                </div>
+                <textarea>suggestions will appear here in the future</textarea>
+            </div>
             <button id="ping">Click me</button>
         </div>
-        </div>
+    </div>
 
-        <script>
+    <script>
+        const inputCont = document.getElementById("input");
+
+        document.addEventListener("keypress", () => {
+            let inputText = inputCont.value;
+            //inputCont.value.split(" ");
+            console.log("something");
+        });
+
+        function fetchDb(dbPath) {
+            fetch(dbPath)
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error(`Database couldn't be loaded: ${response.status}`);
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    console.log(data)
+                    wordDb = data.words;
+                })
+            .catch (error => console.error('Failed to fetch data:', error));
+        }
+        let wordDb = [];
+        fetchDb("db/testdb.json");
+
         const container = document.getElementById("popup-content");
         const widget = document.getElementById("widget");
 
@@ -27,13 +60,13 @@
 
         async function loadPopup() {
             if (!("documentPictureInPicture" in window)) {
-            alert("Document Picture-in-Picture is not supported in this browser.");
-            return;
+                alert("Document Picture-in-Picture is not supported in this browser.");
+                return;
             }
-            
+
             const pipWindow = await documentPictureInPicture.requestWindow({
-            width: 320,
-            height: 200,
+                width: 320,
+                height: 200,
             });
             const link = document.querySelector('link[rel="stylesheet"]').cloneNode();
             pipWindow.document.head.append(link);
@@ -43,12 +76,13 @@
 
             // Move the widget back to the main page when the popup closes
             pipWindow.addEventListener("pagehide", () => {
-            container.append(widget);
+                container.append(widget);
             });
         };
         document.getElementById("openPip").addEventListener("click", async () => {
             loadPopup();
         });
-        </script>
-    </body>
+    </script>
+</body>
+
 </html>
