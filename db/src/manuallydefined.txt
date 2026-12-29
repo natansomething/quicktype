@@ -1,35 +1,54 @@
 //pronouns
 I|i
-you|y
-it|x
-we|w
 me|m
-he|h
+my|my
+
+you|u
+your|ur
+
+it|x
+its|xs
+
+he|he
+him|hm
+his|hs
+
 she|sh
+her|hr
+
+we|w
+us|us
+
+y'all|yl
+they|ty
 
 
 
-you it we me he my your they she him her his us them our their yourself myself its em himself themselves herself ourselves itself id im theirs 'em wed youre hes ive
+//extremely high-frequency words
+the|t
+that|q
+to|j
 
-that|t
-y|yes
-n|no
+
+//you it we me he my your they she him her his us them our their yourself myself its em himself themselves herself ourselves itself id im theirs 'em wed youre hes ive
+
 
 //conjugations
-im|I'm
-m|am
+I'm|im
+am|am
 
-sd | should
-wd | would
-cd | could
+has|h
+have|hv
+
+should|sd
+would|wd
+could|cd
 
 
 
-r|your
-ur|you're
-idk|I don't know
-idc|I don't care
-idr|I don't remember
-tbh|to be honest
+I don't know|idk
+I don't care|idc
+I don't remember|idr
+to be honest|tbh
 
 

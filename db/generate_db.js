@@ -30,24 +30,32 @@ for (let idx = 0; idx < freqListArr.length; idx++) {
   newDb.push(currWord);
 }
 
-
+let definitions = mandef.split("\n");
+definitions = definitions.filter(item => {return !item.includes("//") && (item.length != 0)});
 //Finding codes for each word
-let existingCodes = "";
+let existingCodes = mandef; //manually defined codes are taken by default
 for (let idx = 0; idx < freqListArr.length; idx++) {
   currWord = newDb[idx].full;
 
-  //first check if its manually defined
-
-  //otherwise asign code according to the algorithm
-  //BETA VERSION: asign the shortest possible unique code based on the initial letters
-
-  for (let size = 1; size < currWord.length + 1; size++) {
-    if (!existingCodes.includes(`|${currWord.slice(0, size)}`)) {
-      newDb[idx].code = currWord.slice(0, size);
-      existingCodes = existingCodes + `${currWord}|${currWord.slice(0, size)}\n`;
-      console.log(newDb[idx]);
-      break;
-    } 
+  //first check if the code is manually defined
+  matchingLine = definitions.find((value, index, array) => {return array[index].includes(`${currWord.trim()}|`)});
+  //console.log(currWord);
+  //console.log(matchingLine);
+  //console.log(idx);
+  //console.log("-----------");
+  if (matchingLine !== undefined) {
+    newDb[idx].code = matchingLine.split("|")[1];
+  } else {
+    //otherwise asign code according to the algorithm
+    //BETA VERSION: asign the shortest possible unique code based on the initial letters
+    for (let size = 1; size < currWord.length + 1; size++) {
+      if (!existingCodes.includes(`|${currWord.slice(0, size)}`)) {
+        newDb[idx].code = currWord.slice(0, size);
+        existingCodes = existingCodes + `\n${currWord}|${currWord.slice(0, size)}`;
+        //console.log(newDb[idx]);
+        break;
+      } 
+    }
   }
    
 
