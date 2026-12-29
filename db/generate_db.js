@@ -8,8 +8,8 @@ const freqListArr = freqlist.split("\n");
 const mandef = fs.readFileSync('./db/src/manuallydefined.txt', 'utf8');
 //console.log(mandef);
 
-const data = require('./testdb.json');
-const wordDb = data.words;
+//const data = require('./testdb.json');
+//const wordDb = data.words;
 //console.log(wordDb);
 
 
@@ -18,7 +18,7 @@ let newDb = [];
 for (let idx = 0; idx < freqListArr.length; idx++) {
   let currWord = new Object();
   let currEntry = freqListArr[idx].split(" ");
-  currWord.full = currEntry[0];
+  currWord.full = currEntry[0].trim();
   currWord.idx = idx;
   //find the -ing form
   for (let idx2 = 0; idx2 < currEntry.length; idx2++) {
@@ -44,13 +44,13 @@ for (let idx = 0; idx < freqListArr.length; idx++) {
   //console.log(idx);
   //console.log("-----------");
   if (matchingLine !== undefined) {
-    newDb[idx].code = matchingLine.split("|")[1];
+    newDb[idx].code = matchingLine.split("|")[1].trim();
   } else {
     //otherwise asign code according to the algorithm
     //BETA VERSION: asign the shortest possible unique code based on the initial letters
     for (let size = 1; size < currWord.length + 1; size++) {
       if (!existingCodes.includes(`|${currWord.slice(0, size)}`)) {
-        newDb[idx].code = currWord.slice(0, size);
+        newDb[idx].code = currWord.slice(0, size).trim();
         existingCodes = existingCodes + `\n${currWord}|${currWord.slice(0, size)}`;
         //console.log(newDb[idx]);
         break;

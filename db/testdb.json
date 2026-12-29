@@ -1,34 +1,1308 @@
-{
-    "words": [
-        {
-            "full": "be",
-            "code": "b",
-            "cat": "aux",
-            "forms": {
-                "past": "was",
-                "past3": ""
-            }
-        },
-        {
-            "full": "I",
-            "code": "i",
-            "cat": "perpro",
-            "forms": "none"
-        },
-        {
-            "full": "do",
-            "code": "d",
-            "cat": "did",
-            "past": "done",
-            "perf": "gotten"
-        },
-        {
-            "full": "get",
-            "code": "gt",
-            "cat": "verb",
-            "past": "got",
-            "perf": "gotten"
-        }
-
-    ]
-}
+[
+  {
+    "full": "you\r",
+    "idx": 0,
+    "code": "u"
+  },
+  {
+    "full": "it\r",
+    "idx": 1,
+    "code": "x"
+  },
+  {
+    "full": "we\r",
+    "idx": 2,
+    "code": "w"
+  },
+  {
+    "full": "me\r",
+    "idx": 3,
+    "code": "m"
+  },
+  {
+    "full": "he\r",
+    "idx": 4,
+    "code": "he"
+  },
+  {
+    "full": "my\r",
+    "idx": 5,
+    "code": "my"
+  },
+  {
+    "full": "your\r",
+    "idx": 6,
+    "code": "ur"
+  },
+  {
+    "full": "they\r",
+    "idx": 7,
+    "code": "ty"
+  },
+  {
+    "full": "she\r",
+    "idx": 8,
+    "code": "sh"
+  },
+  {
+    "full": "him\r",
+    "idx": 9,
+    "code": "hm"
+  },
+  {
+    "full": "her\r",
+    "idx": 10,
+    "code": "hr"
+  },
+  {
+    "full": "his\r",
+    "idx": 11,
+    "code": "hs"
+  },
+  {
+    "full": "us\r",
+    "idx": 12,
+    "code": "us"
+  },
+  {
+    "full": "them\r",
+    "idx": 13,
+    "code": "th"
+  },
+  {
+    "full": "our\r",
+    "idx": 14,
+    "code": "ur"
+  },
+  {
+    "full": "their\r",
+    "idx": 15,
+    "code": "the"
+  },
+  {
+    "full": "yourself\r",
+    "idx": 16,
+    "code": "yo"
+  },
+  {
+    "full": "myself\r",
+    "idx": 17,
+    "code": "mys"
+  },
+  {
+    "full": "its\r",
+    "idx": 18,
+    "code": "xs"
+  },
+  {
+    "full": "em\r",
+    "idx": 19,
+    "code": "e"
+  },
+  {
+    "full": "himself\r",
+    "idx": 20,
+    "code": "hi"
+  },
+  {
+    "full": "themselves\r",
+    "idx": 21,
+    "code": "them"
+  },
+  {
+    "full": "herself\r",
+    "idx": 22,
+    "code": "her"
+  },
+  {
+    "full": "ourselves\r",
+    "idx": 23,
+    "code": "o"
+  },
+  {
+    "full": "itself\r",
+    "idx": 24,
+    "code": "it"
+  },
+  {
+    "full": "id\r",
+    "idx": 25,
+    "code": "id"
+  },
+  {
+    "full": "im\r",
+    "idx": 26,
+    "code": "hm"
+  },
+  {
+    "full": "theirs\r",
+    "idx": 27,
+    "code": "thei"
+  },
+  {
+    "full": "wed\r",
+    "idx": 28,
+    "code": "we"
+  },
+  {
+    "full": "you're\r",
+    "idx": 29,
+    "code": "you"
+  },
+  {
+    "full": "hes",
+    "idx": 30,
+    "code": "hes"
+  },
+  {
+    "full": "I've\r",
+    "idx": 31,
+    "code": "I"
+  },
+  {
+    "full": "I",
+    "idx": 32,
+    "code": "i"
+  },
+  {
+    "full": "the",
+    "idx": 33,
+    "code": "t"
+  },
+  {
+    "full": "to",
+    "idx": 34,
+    "code": "j"
+  },
+  {
+    "full": "a",
+    "idx": 35
+  },
+  {
+    "full": "be",
+    "idx": 36,
+    "ing": "being",
+    "code": "b"
+  },
+  {
+    "full": "and",
+    "idx": 37,
+    "code": "an"
+  },
+  {
+    "full": "that",
+    "idx": 38,
+    "code": "q"
+  },
+  {
+    "full": "of",
+    "idx": 39,
+    "code": "of"
+  },
+  {
+    "full": "in",
+    "idx": 40,
+    "code": "in"
+  },
+  {
+    "full": "what",
+    "idx": 41,
+    "code": "wh"
+  },
+  {
+    "full": "this",
+    "idx": 42,
+    "code": "thi"
+  },
+  {
+    "full": "for",
+    "idx": 43,
+    "code": "f"
+  },
+  {
+    "full": "on",
+    "idx": 44,
+    "code": "on"
+  },
+  {
+    "full": "have",
+    "idx": 45,
+    "ing": "having",
+    "code": "hv"
+  },
+  {
+    "full": "do",
+    "idx": 46,
+    "ing": "doing",
+    "code": "d"
+  },
+  {
+    "full": "no",
+    "idx": 47,
+    "code": "n"
+  },
+  {
+    "full": "not",
+    "idx": 48,
+    "code": "no"
+  },
+  {
+    "full": "don",
+    "idx": 49,
+    "code": "do"
+  },
+  {
+    "full": "know",
+    "idx": 50,
+    "ing": "knowing",
+    "code": "idk"
+  },
+  {
+    "full": "can",
+    "idx": 51,
+    "code": "ca"
+  },
+  {
+    "full": "with",
+    "idx": 52,
+    "code": "wi"
+  },
+  {
+    "full": "but",
+    "idx": 53,
+    "code": "bu"
+  },
+  {
+    "full": "all",
+    "idx": 54,
+    "code": "yl"
+  },
+  {
+    "full": "so",
+    "idx": 55,
+    "code": "so"
+  },
+  {
+    "full": "just",
+    "idx": 56,
+    "code": "ju"
+  },
+  {
+    "full": "there",
+    "idx": 57,
+    "code": "ther"
+  },
+  {
+    "full": "here",
+    "idx": 58,
+    "code": "here"
+  },
+  {
+    "full": "like",
+    "idx": 59,
+    "ing": "liking",
+    "code": "l"
+  },
+  {
+    "full": "will",
+    "idx": 60,
+    "code": "wil"
+  },
+  {
+    "full": "get",
+    "idx": 61,
+    "ing": "getting",
+    "code": "g"
+  },
+  {
+    "full": "go",
+    "idx": 62,
+    "ing": "going",
+    "code": "go"
+  },
+  {
+    "full": "if",
+    "idx": 63,
+    "code": "if"
+  },
+  {
+    "full": "right",
+    "idx": 64,
+    "code": "r"
+  },
+  {
+    "full": "out",
+    "idx": 65,
+    "ing": "outing",
+    "code": "ou"
+  },
+  {
+    "full": "about",
+    "idx": 66,
+    "code": "ab"
+  },
+  {
+    "full": "up",
+    "idx": 67,
+    "code": "up"
+  },
+  {
+    "full": "at",
+    "idx": 68,
+    "code": "q"
+  },
+  {
+    "full": "now",
+    "idx": 69,
+    "code": "idk"
+  },
+  {
+    "full": "oh",
+    "idx": 70,
+    "code": "oh"
+  },
+  {
+    "full": "one",
+    "idx": 71,
+    "code": "one"
+  },
+  {
+    "full": "come",
+    "idx": 72,
+    "ing": "coming",
+    "code": "co"
+  },
+  {
+    "full": "well",
+    "idx": 73,
+    "code": "wel"
+  },
+  {
+    "full": "how",
+    "idx": 74,
+    "code": "ho"
+  },
+  {
+    "full": "yeah",
+    "idx": 75,
+    "code": "ye"
+  },
+  {
+    "full": "want",
+    "idx": 76,
+    "ing": "wanting",
+    "code": "wa"
+  },
+  {
+    "full": "think",
+    "idx": 77,
+    "ing": "thinking",
+    "code": "thin"
+  },
+  {
+    "full": "as",
+    "idx": 78,
+    "code": "h"
+  },
+  {
+    "full": "see",
+    "idx": 79,
+    "ing": "seeing",
+    "code": "se"
+  },
+  {
+    "full": "good",
+    "idx": 80,
+    "ing": "good-looking",
+    "code": "goo"
+  },
+  {
+    "full": "who",
+    "idx": 81,
+    "code": "who"
+  },
+  {
+    "full": "why",
+    "idx": 82,
+    "code": "why"
+  },
+  {
+    "full": "from",
+    "idx": 83,
+    "code": "fr"
+  },
+  {
+    "full": "let",
+    "idx": 84,
+    "ing": "letting",
+    "code": "le"
+  },
+  {
+    "full": "yes",
+    "idx": 85,
+    "code": "yes"
+  },
+  {
+    "full": "when",
+    "idx": 86,
+    "code": "whe"
+  },
+  {
+    "full": "time",
+    "idx": 87,
+    "code": "ti"
+  },
+  {
+    "full": "okay",
+    "idx": 88,
+    "code": "ok"
+  },
+  {
+    "full": "back",
+    "idx": 89,
+    "ing": "backing",
+    "code": "ba"
+  },
+  {
+    "full": "look",
+    "idx": 90,
+    "ing": "looking",
+    "code": "lo"
+  },
+  {
+    "full": "would",
+    "idx": 91,
+    "code": "wd"
+  },
+  {
+    "full": "where",
+    "idx": 92,
+    "code": "wher"
+  },
+  {
+    "full": "take",
+    "idx": 93,
+    "ing": "taking",
+    "code": "ta"
+  },
+  {
+    "full": "then",
+    "idx": 94,
+    "code": "then"
+  },
+  {
+    "full": "or",
+    "idx": 95,
+    "code": "or"
+  },
+  {
+    "full": "tell",
+    "idx": 96,
+    "ing": "telling",
+    "code": "te"
+  },
+  {
+    "full": "really",
+    "idx": 97,
+    "ing": "ring",
+    "code": "re"
+  },
+  {
+    "full": "man",
+    "idx": 98,
+    "ing": "manning",
+    "code": "ma"
+  },
+  {
+    "full": "some",
+    "idx": 99,
+    "code": "som"
+  },
+  {
+    "full": "say",
+    "idx": 100,
+    "ing": "saying",
+    "code": "sa"
+  },
+  {
+    "full": "hey",
+    "idx": 101,
+    "code": "ty"
+  },
+  {
+    "full": "could",
+    "idx": 102,
+    "code": "cd"
+  },
+  {
+    "full": "didn",
+    "idx": 103,
+    "code": "di"
+  },
+  {
+    "full": "by",
+    "idx": 104,
+    "code": "by"
+  },
+  {
+    "full": "need",
+    "idx": 105,
+    "ing": "needing",
+    "code": "ne"
+  },
+  {
+    "full": "something",
+    "idx": 106,
+    "ing": "something",
+    "code": "some"
+  },
+  {
+    "full": "too",
+    "idx": 107,
+    "code": "to"
+  },
+  {
+    "full": "more",
+    "idx": 108,
+    "code": "mo"
+  },
+  {
+    "full": "way",
+    "idx": 109,
+    "code": "way"
+  },
+  {
+    "full": "down",
+    "idx": 110,
+    "code": "dow"
+  },
+  {
+    "full": "make",
+    "idx": 111,
+    "ing": "making",
+    "code": "mak"
+  },
+  {
+    "full": "very",
+    "idx": 112,
+    "code": "v"
+  },
+  {
+    "full": "never",
+    "idx": 113,
+    "code": "nev"
+  },
+  {
+    "full": "only",
+    "idx": 114,
+    "code": "onl"
+  },
+  {
+    "full": "people",
+    "idx": 115,
+    "code": "p"
+  },
+  {
+    "full": "over",
+    "idx": 116,
+    "code": "ov"
+  },
+  {
+    "full": "because",
+    "idx": 117,
+    "code": "be"
+  },
+  {
+    "full": "little",
+    "idx": 118,
+    "code": "li"
+  },
+  {
+    "full": "please",
+    "idx": 119,
+    "code": "pl"
+  },
+  {
+    "full": "love",
+    "idx": 120,
+    "ing": "loving",
+    "code": "lov"
+  },
+  {
+    "full": "should",
+    "idx": 121,
+    "code": "sd"
+  },
+  {
+    "full": "mean",
+    "idx": 122,
+    "code": "me"
+  },
+  {
+    "full": "sorry",
+    "idx": 123,
+    "code": "sor"
+  },
+  {
+    "full": "give",
+    "idx": 124,
+    "ing": "giving",
+    "code": "gi"
+  },
+  {
+    "full": "off",
+    "idx": 125,
+    "code": "off"
+  },
+  {
+    "full": "thank",
+    "idx": 126,
+    "ing": "thanking",
+    "code": "tha"
+  },
+  {
+    "full": "any",
+    "idx": 127,
+    "code": "any"
+  },
+  {
+    "full": "two",
+    "idx": 128,
+    "code": "tw"
+  },
+  {
+    "full": "even",
+    "idx": 129,
+    "code": "ev"
+  },
+  {
+    "full": "much",
+    "idx": 130,
+    "code": "mu"
+  },
+  {
+    "full": "sure",
+    "idx": 131,
+    "code": "su"
+  },
+  {
+    "full": "thing",
+    "idx": 132,
+    "ing": "thing",
+    "code": "thing"
+  },
+  {
+    "full": "these",
+    "idx": 133,
+    "code": "thes"
+  },
+  {
+    "full": "help",
+    "idx": 134,
+    "ing": "helping",
+    "code": "hel"
+  },
+  {
+    "full": "first",
+    "idx": 135,
+    "code": "fi"
+  },
+  {
+    "full": "into",
+    "idx": 136,
+    "code": "int"
+  },
+  {
+    "full": "anything",
+    "idx": 137,
+    "ing": "anything",
+    "code": "anyt"
+  },
+  {
+    "full": "still",
+    "idx": 138,
+    "code": "st"
+  },
+  {
+    "full": "find",
+    "idx": 139,
+    "ing": "finding",
+    "code": "fin"
+  },
+  {
+    "full": "life",
+    "idx": 140,
+    "code": "lif"
+  },
+  {
+    "full": "nothing",
+    "idx": 141,
+    "ing": "nothing",
+    "code": "not"
+  },
+  {
+    "full": "sir",
+    "idx": 142,
+    "code": "si"
+  },
+  {
+    "full": "day",
+    "idx": 143,
+    "code": "da"
+  },
+  {
+    "full": "god",
+    "idx": 144,
+    "code": "god"
+  },
+  {
+    "full": "work",
+    "idx": 145,
+    "ing": "working",
+    "code": "wo"
+  },
+  {
+    "full": "uh",
+    "idx": 146,
+    "code": "uh"
+  },
+  {
+    "full": "again",
+    "idx": 147,
+    "code": "ag"
+  },
+  {
+    "full": "maybe",
+    "idx": 148,
+    "code": "may"
+  },
+  {
+    "full": "must",
+    "idx": 149,
+    "code": "mus"
+  },
+  {
+    "full": "before",
+    "idx": 150,
+    "code": "bef"
+  },
+  {
+    "full": "other",
+    "idx": 151,
+    "code": "ot"
+  },
+  {
+    "full": "wait",
+    "idx": 152,
+    "ing": "waiting",
+    "code": "wai"
+  },
+  {
+    "full": "stop",
+    "idx": 153,
+    "code": "sto"
+  },
+  {
+    "full": "call",
+    "idx": 154,
+    "ing": "calling",
+    "code": "cal"
+  },
+  {
+    "full": "after",
+    "idx": 155,
+    "code": "af"
+  },
+  {
+    "full": "win",
+    "idx": 156,
+    "ing": "winning",
+    "code": "win"
+  },
+  {
+    "full": "talk",
+    "idx": 157,
+    "ing": "talking",
+    "code": "tal"
+  },
+  {
+    "full": "away",
+    "idx": 158,
+    "code": "aw"
+  },
+  {
+    "full": "home",
+    "idx": 159,
+    "code": "hom"
+  },
+  {
+    "full": "night",
+    "idx": 160,
+    "code": "ni"
+  },
+  {
+    "full": "put",
+    "idx": 161,
+    "ing": "putting",
+    "code": "pu"
+  },
+  {
+    "full": "great",
+    "idx": 162,
+    "code": "gr"
+  },
+  {
+    "full": "those",
+    "idx": 163,
+    "code": "tho"
+  },
+  {
+    "full": "last",
+    "idx": 164,
+    "ing": "lasting",
+    "code": "la"
+  },
+  {
+    "full": "everything",
+    "idx": 165,
+    "ing": "everything",
+    "code": "eve"
+  },
+  {
+    "full": "mr",
+    "idx": 166,
+    "code": "mr"
+  },
+  {
+    "full": "new",
+    "idx": 167,
+    "code": "new"
+  },
+  {
+    "full": "always",
+    "idx": 168,
+    "code": "al"
+  },
+  {
+    "full": "keep",
+    "idx": 169,
+    "ing": "keeping",
+    "code": "k"
+  },
+  {
+    "full": "long",
+    "idx": 170,
+    "code": "lon"
+  },
+  {
+    "full": "year",
+    "idx": 171,
+    "code": "yea"
+  },
+  {
+    "full": "leave",
+    "idx": 172,
+    "ing": "leaving",
+    "code": "lea"
+  },
+  {
+    "full": "money",
+    "idx": 173,
+    "code": "mon"
+  },
+  {
+    "full": "around",
+    "idx": 174,
+    "code": "ar"
+  },
+  {
+    "full": "doesn",
+    "idx": 175,
+    "code": "doe"
+  },
+  {
+    "full": "name",
+    "idx": 176,
+    "ing": "naming",
+    "code": "na"
+  },
+  {
+    "full": "place",
+    "idx": 177,
+    "code": "pla"
+  },
+  {
+    "full": "feel",
+    "idx": 178,
+    "ing": "feeling",
+    "code": "fe"
+  },
+  {
+    "full": "guy",
+    "idx": 179,
+    "code": "gu"
+  },
+  {
+    "full": "father",
+    "idx": 180,
+    "code": "fa"
+  },
+  {
+    "full": "old",
+    "idx": 181,
+    "code": "ol"
+  },
+  {
+    "full": "isn",
+    "idx": 182,
+    "code": "is"
+  },
+  {
+    "full": "which",
+    "idx": 183,
+    "code": "whi"
+  },
+  {
+    "full": "big",
+    "idx": 184,
+    "code": "bi"
+  },
+  {
+    "full": "lot",
+    "idx": 185,
+    "code": "lot"
+  },
+  {
+    "full": "hello",
+    "idx": 186,
+    "code": "hell"
+  },
+  {
+    "full": "nice",
+    "idx": 187,
+    "code": "nic"
+  },
+  {
+    "full": "believe",
+    "idx": 188,
+    "ing": "believing",
+    "code": "bel"
+  },
+  {
+    "full": "girl",
+    "idx": 189,
+    "code": "gir"
+  },
+  {
+    "full": "someone",
+    "idx": 190,
+    "code": "someo"
+  },
+  {
+    "full": "fine",
+    "idx": 191,
+    "code": "fine"
+  },
+  {
+    "full": "thanks",
+    "idx": 192,
+    "code": "than"
+  },
+  {
+    "full": "kind",
+    "idx": 193,
+    "code": "ki"
+  },
+  {
+    "full": "house",
+    "idx": 194,
+    "code": "hou"
+  },
+  {
+    "full": "through",
+    "idx": 195,
+    "code": "thr"
+  },
+  {
+    "full": "course",
+    "idx": 196,
+    "code": "cou"
+  },
+  {
+    "full": "stay",
+    "idx": 197,
+    "ing": "staying",
+    "code": "sta"
+  },
+  {
+    "full": "left",
+    "idx": 198,
+    "code": "lef"
+  },
+  {
+    "full": "dad",
+    "idx": 199,
+    "code": "dad"
+  },
+  {
+    "full": "enough",
+    "idx": 200,
+    "code": "en"
+  },
+  {
+    "full": "happen",
+    "idx": 201,
+    "ing": "happening",
+    "code": "ha"
+  },
+  {
+    "full": "mother",
+    "idx": 202,
+    "code": "mot"
+  },
+  {
+    "full": "wrong",
+    "idx": 203,
+    "code": "wr"
+  },
+  {
+    "full": "world",
+    "idx": 204,
+    "code": "wor"
+  },
+  {
+    "full": "bad",
+    "idx": 205,
+    "code": "bad"
+  },
+  {
+    "full": "three",
+    "idx": 206,
+    "code": "thre"
+  },
+  {
+    "full": "today",
+    "idx": 207,
+    "code": "tod"
+  },
+  {
+    "full": "listen",
+    "idx": 208,
+    "ing": "listening",
+    "code": "lis"
+  },
+  {
+    "full": "another",
+    "idx": 209,
+    "code": "ano"
+  },
+  {
+    "full": "understand",
+    "idx": 210,
+    "code": "un"
+  },
+  {
+    "full": "hear",
+    "idx": 211,
+    "code": "hea"
+  },
+  {
+    "full": "remember",
+    "idx": 212,
+    "code": "idr"
+  },
+  {
+    "full": "ask",
+    "idx": 213,
+    "ing": "asking",
+    "code": "as"
+  },
+  {
+    "full": "own",
+    "idx": 214,
+    "code": "ow"
+  },
+  {
+    "full": "same",
+    "idx": 215,
+    "code": "sam"
+  },
+  {
+    "full": "show",
+    "idx": 216,
+    "ing": "showing",
+    "code": "sho"
+  },
+  {
+    "full": "else",
+    "idx": 217,
+    "code": "el"
+  },
+  {
+    "full": "kill",
+    "idx": 218,
+    "ing": "killing",
+    "code": "kil"
+  },
+  {
+    "full": "next",
+    "idx": 219,
+    "code": "nex"
+  },
+  {
+    "full": "care",
+    "idx": 220,
+    "code": "idc"
+  },
+  {
+    "full": "son",
+    "idx": 221,
+    "code": "son"
+  },
+  {
+    "full": "try",
+    "idx": 222,
+    "ing": "trying",
+    "code": "tr"
+  },
+  {
+    "full": "woman",
+    "idx": 223,
+    "code": "wom"
+  },
+  {
+    "full": "hi",
+    "idx": 224
+  },
+  {
+    "full": "dead",
+    "idx": 225,
+    "code": "de"
+  },
+  {
+    "full": "many",
+    "idx": 226,
+    "code": "man"
+  },
+  {
+    "full": "mind",
+    "idx": 227,
+    "code": "mi"
+  },
+  {
+    "full": "wasn",
+    "idx": 228,
+    "code": "was"
+  },
+  {
+    "full": "friend",
+    "idx": 229,
+    "code": "fri"
+  },
+  {
+    "full": "mom",
+    "idx": 230,
+    "code": "mom"
+  },
+  {
+    "full": "morning",
+    "idx": 231,
+    "ing": "morning",
+    "code": "mor"
+  },
+  {
+    "full": "boy",
+    "idx": 232,
+    "code": "bo"
+  },
+  {
+    "full": "together",
+    "idx": 233,
+    "code": "tog"
+  },
+  {
+    "full": "job",
+    "idx": 234,
+    "code": "jo"
+  },
+  {
+    "full": "family",
+    "idx": 235,
+    "code": "fam"
+  },
+  {
+    "full": "without",
+    "idx": 236,
+    "code": "wit"
+  },
+  {
+    "full": "baby",
+    "idx": 237,
+    "code": "bab"
+  },
+  {
+    "full": "room",
+    "idx": 238,
+    "code": "ro"
+  },
+  {
+    "full": "wouldn",
+    "idx": 239,
+    "code": "wou"
+  },
+  {
+    "full": "already",
+    "idx": 240,
+    "code": "alr"
+  },
+  {
+    "full": "move",
+    "idx": 241,
+    "ing": "moving",
+    "code": "mov"
+  },
+  {
+    "full": "most",
+    "idx": 242,
+    "code": "mos"
+  },
+  {
+    "full": "live",
+    "idx": 243,
+    "ing": "living",
+    "code": "liv"
+  },
+  {
+    "full": "miss",
+    "idx": 244,
+    "ing": "missing",
+    "code": "mis"
+  },
+  {
+    "full": "actually",
+    "idx": 245,
+    "ing": "acting",
+    "code": "ac"
+  },
+  {
+    "full": "huh",
+    "idx": 246,
+    "code": "hu"
+  },
+  {
+    "full": "shit",
+    "idx": 247,
+    "ing": "shitting",
+    "code": "shi"
+  },
+  {
+    "full": "both",
+    "idx": 248,
+    "code": "bot"
+  },
+  {
+    "full": "once",
+    "idx": 249,
+    "code": "onc"
+  }
+]

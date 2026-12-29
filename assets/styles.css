@@ -5,3 +5,13 @@
 .violettxt {
     color: blueviolet;
 }
+
+textarea {
+    border-radius: 10px;
+    border-color: white;
+    padding: 5px;
+    margin: 5px;
+    font-family: verdana;
+    resize: vertical;
+    justify-content: stretch;
+}

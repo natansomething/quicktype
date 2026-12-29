@@ -10,52 +10,97 @@
     <button id="openPip">Open popup</button>
 
     <div id="popup-content" style="display: block;">
-        <div id="widget" style="font-family: sans-serif; padding: 16px; ">
-            <h3 class="violettxt">Always on Top</h3>
+        <div id="widget" style="font-family: sans-serif; padding: 16px; background-color:#e8f2f7">
+            <h3 class="violettxt">QuickType</h3>
             <div style="display: inline-flex; width: 100%" ; justify-content:stretch>
-                <div style="background-color:#c5d4db; display: flex; flex-direction: column; width: 60%">
-                    <textarea id="input">eng</textarea>
-                    <textarea id="output">English</textarea>
+                <div style="display: flex; flex-direction: column; width: 60%">
+                    <textarea style="height: 50px" id="input">eng</textarea>
+                    <textarea style="height: 50px" id="output">English</textarea>
                 </div>
                 <textarea>suggestions will appear here in the future</textarea>
             </div>
-            <button id="ping">Click me</button>
+            <!-- <button id="ping">Click me</button> -->
         </div>
     </div>
 
     <script>
         const inputCont = document.getElementById("input");
+        const outputCont = document.getElementById("output");
 
-        document.addEventListener("keypress", () => {
-            let inputText = inputCont.value;
-            //inputCont.value.split(" ");
-            console.log("something");
-        });
+        //let wordDb = [];
 
-        function fetchDb(dbPath) {
-            fetch(dbPath)
-                .then(response => {
-                    if (!response.ok) {
-                        throw new Error(`Database couldn't be loaded: ${response.status}`);
-                    }
-                    return response.json();
-                })
-                .then(data => {
-                    console.log(data)
-                    wordDb = data.words;
-                })
-            .catch (error => console.error('Failed to fetch data:', error));
+    async function fetchDb(dbPath) {
+        try {
+            const response = await fetch(dbPath);
+            if (!response.ok) {
+                throw new Error(`Database couldn't be loaded: ${response.status}`);
+            }
+            const data = await response.json();
+            console.log(data);
+            return data;
+        } catch (error) {
+            console.error('Failed to fetch data:', error);
+            return null; // or rethrow if callers should handle failures
         }
-        let wordDb = [];
-        fetchDb("db/testdb.json");
+    }
+
+    //const wordDb = await fetchDb("db/testdb.json");
+let wordDbGlobal = new Array; //used for testing only
+fetchDb("db/testdb.json").then(wordDb => {
+    wordDbGlobal = wordDb;
+
+
+        widget.addEventListener("input", () => {
+            trackChanges();
+
+        });
+});
+
+        function trackChanges() {
+            let inputText = inputCont.value;
+            console.log(inputText);
+            let cursorPos = inputCont.selectionStart;
+            console.log(cursorPos);
+            let pre = inputText.slice(0, cursorPos);
+            let post = inputText.slice(cursorPos);
+            console.log(`${pre}[CHANGE]${post}`);
+            console.log(`${pre.split(/\b/)} [CHANGE] ${post.split(/\b/)}`);
+            //let inputBC =
+
+            let inArr = inputText.split(/\b/);
+            let outArr = new Array;
+            inArr.forEach((item) => {
+                outArr.push(codeInterpreter(item, wordDbGlobal));
+            });
+            outputCont.value = outArr.join("");
+
+        }
+
+
+        
+        function codeInterpreter(wCode, wordDb) {
+            let match = wordDbGlobal.find((item) => item.code == wCode);
+            if (!match) {
+                return wCode;
+            } else {
+                    return match.full;
+                }
+        }
+
+        
+
+
+
+        // ------------------- POP UP LOGIC --------------------
 
         const container = document.getElementById("popup-content");
         const widget = document.getElementById("widget");
 
         // Attach inner button listeners ONCE
-        widget.querySelector("#ping").addEventListener("click", () => {
+        /*widget.querySelector("#ping").addEventListener("click", () => {
             alert("Clicked from the floating window!");
-        });
+        });*/
+
 
 
         async function loadPopup() {
