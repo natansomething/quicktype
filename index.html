@@ -29,32 +29,32 @@
 
         //let wordDb = [];
 
-    async function fetchDb(dbPath) {
-        try {
-            const response = await fetch(dbPath);
-            if (!response.ok) {
-                throw new Error(`Database couldn't be loaded: ${response.status}`);
+        async function fetchDb(dbPath) {
+            try {
+                const response = await fetch(dbPath);
+                if (!response.ok) {
+                    throw new Error(`Database couldn't be loaded: ${response.status}`);
+                }
+                const data = await response.json();
+                console.log(data);
+                return data;
+            } catch (error) {
+                console.error('Failed to fetch data:', error);
+                return null; // or rethrow if callers should handle failures
             }
-            const data = await response.json();
-            console.log(data);
-            return data;
-        } catch (error) {
-            console.error('Failed to fetch data:', error);
-            return null; // or rethrow if callers should handle failures
         }
-    }
 
-    //const wordDb = await fetchDb("db/testdb.json");
-let wordDbGlobal = new Array; //used for testing only
-fetchDb("db/testdb.json").then(wordDb => {
-    wordDbGlobal = wordDb;
+        //const wordDb = await fetchDb("db/testdb.json");
+        let wordDbGlobal = new Array; //used for testing only
+        fetchDb("db/testdb.json").then(wordDb => {
+            wordDbGlobal = wordDb;
 
 
-        widget.addEventListener("input", () => {
-            trackChanges();
+            widget.addEventListener("input", () => {
+                trackChanges();
 
+            });
         });
-});
 
         function trackChanges() {
             let inputText = inputCont.value;
@@ -77,17 +77,28 @@ fetchDb("db/testdb.json").then(wordDb => {
         }
 
 
-        
-        function codeInterpreter(wCode, wordDb) {
+
+        function codeInterpreter(wCodeFull, wordDb) {
+            const wCode = wCodeFull.split(/[0-9]/)[0];
+            let wCodeFunc = -1;
+            if (wCodeFull.split(/[0-9]/).length != 1) {
+                wCodeFunc = wCodeFull.match(/[0-9]/)[0];
+                
+            }
+
             let match = wordDbGlobal.find((item) => item.code == wCode);
-            if (!match) {
-                return wCode;
-            } else {
+            if (wCodeFunc == -1) {
+                if (!match) {
+                    return wCode;
+                } else {
                     return match.full;
                 }
+            } else if (wCodeFunc == 3) { //ING FORM
+                return match?.ing ?? `${wCode}ing`;
+            }
         }
 
-        
+
 
 
 

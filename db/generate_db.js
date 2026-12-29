@@ -2,7 +2,7 @@
 
 //FETCHING DATA
 const fs = require('fs');
-const freqlist = fs.readFileSync('./db/src/freqlistShort.txt', 'utf8');
+const freqlist = fs.readFileSync('./db/src/wordsbyfreq.txt', 'utf8');
 const freqListArr = freqlist.split("\n");
 //console.log(freqlist);
 const mandef = fs.readFileSync('./db/src/manuallydefined.txt', 'utf8');
@@ -64,4 +64,4 @@ for (let idx = 0; idx < freqListArr.length; idx++) {
 
 
 //saving the db
-fs.writeFileSync('./db/generateddbs/db1.json', JSON.stringify(newDb, null, 2));
+fs.writeFileSync('./db/testdb.json', JSON.stringify(newDb, null, 2));
